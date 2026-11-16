@@ -67,15 +67,15 @@
         transition: 0.2s;
     }
 
-    .container {display: grid; gap: 3rem;}
+    .container {display: grid; gap: 2rem;}
     #rules-join {grid-template-columns: 1fr 1fr;}
     #code-svg {grid-template-columns: 2fr 5fr;}
     #code-text {grid-template-columns: 1fr 1fr 1fr 1fr;}
     #poster {grid-template-columns: 1fr 3fr;}
 
-    .m-button {grid-area: button} .m-desc {grid-area: desc} .m-region {grid-area: loc} .m-rating {grid-area: rating}
+    .m-button {grid-area: button; transition: 0.2s;} .m-desc {grid-area: desc} .m-region {grid-area: loc} .m-rating {grid-area: rating}
     .member{
-        display: grid; grid-template: "button desc loc rating" auto / auto 70% 10% auto; justify-content: space-between;
+        display: grid; grid-template: "button desc loc rating" auto / 6rem 70% 10% auto; justify-content: space-between;
         height: fit-content; padding: 0.5rem 1rem;
         &:nth-child(2n) {background-color: #eaeed9;}
         & > span:nth-child(3) {font-size: smaller; text-align: right; margin-right: 1rem}
@@ -85,6 +85,7 @@
         &[data-rating="mature"]::before { content: "⚠️" }
         &[data-rating="adult only"]::before { content: "🔞" }
     }
+    .m-button:hover{scale: 1.1}
 
     #codes .section {text-align: center;}
 

@@ -19,4 +19,8 @@
       url: "https://wills.nekoweb.org/",
       title: "Will's Web"
     },
+    {
+      url: "https://coolguy.website/",
+      title: "Coolguy.website"
+    },
   ];
