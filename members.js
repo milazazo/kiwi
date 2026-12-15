@@ -23,4 +23,8 @@
       url: "https://coolguy.website/",
       title: "Coolguy.website"
     },
+    {
+      url: "https://hellokittyminigun.neocities.org/",
+      title: "Eternal Engine"
+    },
   ];

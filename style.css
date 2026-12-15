@@ -85,7 +85,7 @@
         &[data-rating="mature"]::before { content: "⚠️" }
         &[data-rating="adult only"]::before { content: "🔞" }
     }
-    .m-button:hover{scale: 1.1}
+    .m-button:hover{transform: translateY(-0.3rem) rotate(-2deg);}
 
     #codes .section {text-align: center;}
 
