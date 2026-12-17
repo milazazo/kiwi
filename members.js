@@ -27,4 +27,8 @@
       url: "https://hellokittyminigun.neocities.org/",
       title: "Eternal Engine"
     },
+    {
+      url: "https://sunnywinter.neocities.org/",
+      title: "SUNNY"
+    },
   ];
